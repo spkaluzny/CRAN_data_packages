@@ -6,6 +6,7 @@ SouthKoreAPIs;Access South Korean Data via Public APIs and Curated Datasets;econ
 IndiAPIs;Access Indian Data via Public APIs and Curated Datasets;economics,demographics,environment,epidemiology;api,static;India
 IndonesiAPIs;Access Indonesian Data via Public APIs and Curated Datasets;economics,demographics,environment,epidemiology;api,static;Indonesia
 ADER;Data Analysis in Ecology;textbook,ecology;static;
+aemo;Download Australian Energy Market Operator Data;energy,finance;api;Australia
 AER;Applied Econometrics with R;textbook,econometrics`;static;
 agridatasets;A Comprehensive Collection of Agricultural and Agronomic Datasets;agriculture;static;
 AHMbook;Functions and Data for the Book 'Applied Hierarchical Modeling in Ecology' Vols 1 and 2;syntheticdata,ecology,textbook;simulate;
@@ -95,6 +96,7 @@ brpop;Brazilian Population Estimatives;government,population;static;Brazil
 brranching;Fetch 'Phylogenies' from Many Sources;biology;api;
 bruneimap;Maps and Spatial Data of Brunei;maps,infrasturcture;static;Brunei
 BRVM;Retrieve Historical Data of Companies Listed on the 'BRVM' Stock Exchange;finance;api;Africa
+brvmr;Free Access to BRVM Stock Market Data;finance;api;Africa
 BSDA;Basic Statistics and Data Analysis;textbook;static;
 bundesbank;Download Data from Bundesbank;finance,banking,timeseries;api;Germany
 bushtucker;'I'm a Celebrity Get Me Out of Here' Data;popculture;static;UK
@@ -610,6 +612,7 @@ microdatasus;Download and Process 'DataSUS' Files;health;api;Brazil
 microdemic;'Microsoft Academic' API Client;;api;
 micsr;Microeconometrics with R;textbook,economics;static;
 MindOnStats;Data sets included in Utts and Heckard's Mind on Statistics;textbook;static;
+misocialr;Access the Brazilian 'MDS' Social Information Matrix ('MI Social') API from 'R';government;api;Brazil
 mistat;Data Sets, Functions and Examples from the Book: "Modern Industrial Statistics" by Kenett, Zacks and Amberti;textbook;static;
 misuvi;Access the Michigan Substance Use Vulnerability Index (MI-SUVI);health,maps;api;USA
 mlbench;Machine Learning Benchmark Problems;benchmarks,machinelearning;static;
@@ -701,6 +704,7 @@ OCSdata;Download Data from the 'Open Case Studies' Repository;education;api;
 odbr;Download Data from Brazil's Origin Destination Surveys;travel;api;Brazil
 oddsapiR;Access Live Sports Odds from the Odds API;sports;api;
 odns;Access Scottish Health and Social Care Open Data;health;api;Scotland
+OECDdata;Fast and Friendly Access to OECD Data;economics;api;
 oews2021;May 2021 Occupational Employment and Wage Statistics;labor,economics;static;USA
 okcupiddata;OkCupid Profile Data for Introductory Statistics and Data Science Courses;;static;
 oldbailey;For Accessing the Old Bailey Open Data;law;api;UK
@@ -1124,7 +1128,7 @@ usmap;US Maps Including Alaska and Hawaii;maps;static;USA
 USpopcenters;United States Centers of Population (Centroids);maps,census;static;USA
 UStatBookABSC;A Companion Package to the Book "U-Statistics, M-Estimation and Resampling";textbook;static;
 ustfd;API Client for US Treasury Fiscal Data;finance;api;USA
-UlavalSSD;Quebec Data and Tools for Introductory Data Science;weather,food,teacing;static;Canada
+UlavalSSD;Quebec Data and Tools for Introductory Data Science;weather,food,teaching;static;Canada
 vagalumeR;Access to the 'Vagalume' API;;api;
 valet;Provide R Client to the Bank of Canada's Valet API;finance;api;Canada
 VancouvR;Access the 'City of Vancouver' Open Data API;government;api;Canada
