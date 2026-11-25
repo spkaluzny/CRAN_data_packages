@@ -32,7 +32,7 @@ astrodatR;Astronomical Data;;static;
 astsa;Applied Statistical Time Series Analysis;textbook,timeseries;static;
 asylum;Data on Asylum and Resettlement for the UK;government;static;UK
 AtmChile;Download Air Quality and Meteorological Information of Chile;weather;api;Chile
-atus;American Time Use Survey Data;;static;
+ato;Download and Tidy Australian Taxation Office Data;government,taxes;api;Australia
 auk;eBird Data Extraction and Processing in R;biology;api;
 aurin;Access Datasets from the 'AURIN' API;health,transportation,economic;api;Australia
 ausOpenData;A Lightweight Interface to the Austin, Texas Open Data APIs;government;api;USA
@@ -541,6 +541,7 @@ kayadata;Kaya Identity Data for Nations and Regions;government,climate,energy;st
 kgp;1000 Genomes Project Metadata;genomics;static;
 kidsides;Download, Cache, and Connect to KidSIDES;medicine;api;
 KingCountyHouses;Data on House Sales in King County WA;housing;static;USA
+knbsdata;Discover, Retrieve and Cite Official Kenyan Statistics;government;api;Kenya
 Knoema;Interface to the Knoema API;timeseries;api;
 kofdata;Get Data from the 'KOF Datenservice' API;;api;
 konya;R Wrapper for Konya Municipality Open Data Portal;government;api;Turkey
