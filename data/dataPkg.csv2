@@ -163,6 +163,7 @@ collegeScorecard;US College Scorecard Data;education;static;USA
 comorosmaps;Comoro Islands Maps;maps;static;Comoros
 completejourney;Retail Shopping Data;;static;
 comtradr;Interface with the United Nations Comtrade API;shipping;api;
+condepe;Access the Open Data of the Pernambuco Observatory;government;api;Brazil
 congress;Access the Congress.gov API;text,government;api;USA
 conjurer;A Parametric Method for Generating Synthetic Data;syntheticdata;simulate;
 contactdata;Social Contact Matrices for 177 Countries;demography,epidemiology;static;
