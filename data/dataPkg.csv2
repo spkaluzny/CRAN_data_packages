@@ -256,6 +256,7 @@ deeptimedata;Geologic Pattern Data from FGDC Used in 'deeptime';geology;static;
 demcon;Interfacing with Popular Polity, Institutional, and Constitutional Datasets;polisci;api;
 denguedatahub;A Tidy Format Datasets of Dengue by Country;health,disease;static;
 DescriptiveStats.OBeu;Descriptive Statistics OpenBudgets.eu;;api;
+dgeecr;Access to Portuguese Education Statistics by Region (DGEEC);education;api;Portugal
 dhsage;Reproductive Age Female Data of Various Demographic Health Surveys;demography,health;static;
 dictionaRy;Retrieve the Dictionary Definitions of English Words;words;api;
 discrtr;A Companion Package for the Book "Discrete Choice Analysis with 'R'";textbook;static;
@@ -312,6 +313,7 @@ EngrExpt;Data sets from "Introductory Statistics for Engineering Experimentation
 engsoccerdata;English and European Soccer Results 1871-2016;sports;static;
 ensemblepp;Ensemble Postprocessing Data Sets;textbook;static;
 enshuman;Human Gene Annotation Data from 'Ensembl';genomics;static;
+eorscope;Statutory Employer Contribution Rates by Country;finance;static;
 eph;Argentina's Permanent Household Survey Data and Manipulation Utilities;;api;Argentina
 epidatr;Client for Delphi's 'Epidata' API;epidemiology,covid19;api;USA
 epimdr2;Functions and Data for "Epidemics: Models and Data in R (2nd Edition)";textbook;static;
@@ -413,6 +415,7 @@ geogenr;Geomultistar Generator from American Community Survey (ACS) Geodatabases
 geoidep;Download Geographic Data on Various Topics Provided and Managed by the Spatial Data Infrastructure of Peru;maps,spatial,environment,agriculture,climate;api;Peru
 geomedb;Fetch 'GeOMe-db' FIMS Data;;api;
 geoperu;Download Spatial Datasets of Peru;maps,spatial;api;Peru
+georgiacivicdata;Access Public Data from 'Georgia Civic Data';government;api;USA
 gerda;German Election Database (GERDA);elections;api;Germany
 GermaParl;Download and Augment the Corpus of Plenary Protocols of the German Bundestag;government;api;
 gesisdata;Reproducible Data Retrieval from the GESIS Data Archive;socialscience;api;
